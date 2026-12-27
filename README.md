@@ -8,9 +8,9 @@
 
 **6840 برنامج في 30 قسم، بأيقوناتهم الأصلية، وتحميل سريع لأكثر من برنامج مع بعض**
 
-[![تحميل البرنامج](https://img.shields.io/badge/⬇_تحميل_البرنامج-2563eb?style=for-the-badge)](https://github.com/YahyaNader/yahia-download-hub-releases/releases/latest)
-[![YouTube](https://img.shields.io/badge/YouTube-تعليم_الكمبيوتر_مع_يحيي_نادر_محمود-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
-[![Discord](https://img.shields.io/badge/Discord-سيرفر_Norvix-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3UdcMkabB)
+[![Download](https://img.shields.io/badge/Download-Yahia_Download_Hub-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YahyaNader/yahia-download-hub-releases/releases/latest)
+[![YouTube](https://img.shields.io/badge/YouTube-YahiaNaderMahmoud-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
+[![Discord](https://img.shields.io/badge/Discord-Norvix-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/N3UdcMkabB)
 
 **Developed by YahiaNaderMahmoud**
 
