@@ -6,7 +6,7 @@
 
 ### كل برامجك من مكان واحد
 
-**6840 برنامج في 30 قسم، بأيقوناتهم الأصلية، وتحميل سريع لأكثر من برنامج مع بعض**
+**برامج كتير في أقسام مرتبة، بأيقوناتهم الأصلية، وتحميل سريع لأكثر من برنامج مع بعض**
 
 [![Download](https://img.shields.io/badge/Download-Yahia_Download_Hub-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YahyaNader/yahia-download-hub-releases/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-YahiaNaderMahmoud-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
@@ -28,7 +28,7 @@
 
 | | |
 |---|---|
-| **6840 برنامج في 30 قسم** | متصفحات، مشغلات ومالتي ميديا، تعريفات، ألعاب ومحاكيات، برمجة، تصميم، أمان، VPN، شات واجتماعات، وقسم AI فيه 599 أداة ذكاء اصطناعي |
+| **أقسام مرتبة لكل حاجة** | متصفحات، مشغلات ومالتي ميديا، تعريفات، ألعاب ومحاكيات، برمجة، تصميم، أمان، VPN، شات واجتماعات، وقسم AI كبير لأدوات الذكاء الاصطناعي |
 | **أيقونة كل برنامج الأصلية** | بتعرف البرنامج من شكله على طول، Chrome بأيقونة Chrome وDiscord بأيقونة Discord |
 | **بحث سريع** | اكتب اسم اللي أنت عايزه وهتلاقيه، أو انزل في القسم اللي يخصه وقلّب براحتك |
 | **تحميل متوازي** | نزّل من 1 لحد 4 برامج مع بعض بدل واحد ورا التاني |
