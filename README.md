@@ -17,6 +17,7 @@
     <img src="https://img.shields.io/badge/Discord-Server-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" />
   </a>
 </p>
+<p><img src="assets/screenshot.png" alt="AIO Download Center" width="900" /></p>
 
 </div>
 
