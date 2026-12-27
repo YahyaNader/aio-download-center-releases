@@ -6,7 +6,7 @@
 
 ### كل برامجك من مكان واحد
 
-**برامج كتير في أقسام مرتبة، بأيقوناتهم الأصلية، وتحميل سريع لأكثر من برنامج مع بعض**
+**برامج كتير في أقسام مرتبة، وتحميل سريع لأكثر من برنامج مع بعض**
 
 [![Download](https://img.shields.io/badge/Download-Yahia_Download_Hub-2563eb?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YahyaNader/yahia-download-hub-releases/releases/latest)
 [![YouTube](https://img.shields.io/badge/YouTube-YahiaNaderMahmoud-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@yahianadermahmoudtech)
